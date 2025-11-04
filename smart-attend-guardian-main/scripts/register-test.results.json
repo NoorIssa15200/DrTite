@@ -1,0 +1,29 @@
+{
+  "url": "https://vtrqbshiflnvgxtxpama.supabase.co",
+  "results": [
+    {
+      "ok": true,
+      "role": "student",
+      "email": "test.student.202510190045555666@mailinator.com",
+      "userId": "943a9441-5a12-48b4-91ef-2831fe029207",
+      "profileVerified": false,
+      "note": "No session; confirm email then login to verify profile."
+    },
+    {
+      "ok": true,
+      "role": "lecturer",
+      "email": "test.lecturer.202510190045592349@mailinator.com",
+      "userId": "123e3c7c-5717-4798-ab9a-a2922c085d58",
+      "profileVerified": false,
+      "note": "No session; confirm email then login to verify profile."
+    },
+    {
+      "ok": true,
+      "role": "admin",
+      "email": "test.admin.202510190046031158@mailinator.com",
+      "userId": "20e195f2-3dab-41f9-ae2c-9f6d52e878ba",
+      "profileVerified": false,
+      "note": "No session; confirm email then login to verify profile."
+    }
+  ]
+}
